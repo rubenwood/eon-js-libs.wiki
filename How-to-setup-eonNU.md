@@ -1,4 +1,4 @@
-# How to
+# How to setup eonNU in EON Studio
 
 1) Add a Script node
 2) Type something in the includes field
